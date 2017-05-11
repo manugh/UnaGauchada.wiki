@@ -3,7 +3,7 @@
  - [Entrevista 2](https://www.dropbox.com/s/qrzguv3y74loewi/Entrevista%202.doc?dl=0)
  - [SRS](https://www.dropbox.com/s/gw2z2ushtfnca1q/SRS.doc?dl=0)
 
-# Correcciones:
+### Correcciones:
  - [Entrevista 1](https://www.dropbox.com/s/3jgd8pbioevr7m5/Entrevista%201%20-%20Correcciones.odt?dl=0)
  - [Entrevista 2](https://www.dropbox.com/s/xm5uy9mu2g52gdw/Entrevista%202%20-%20Correcciones.odt?dl=0)
  - [SRS](https://www.dropbox.com/s/ie5w46syucljt0j/SRS%20-%20Correcciones.odt?dl=0)
