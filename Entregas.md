@@ -14,7 +14,6 @@
 
 #### Correcciones:
 - [Diagrama de Clases](https://www.dropbox.com/s/7t4oq5jxl23l2ar/DER_Correccion.png?dl=0)
-- Historias de usuario corregidas en Pivotal Tracker.
 
 ## Tercer entrega:
  - [PGP](https://www.dropbox.com/s/chncusxgz0pfj3p/IS2_PGP.doc?dl=0)
