@@ -1,10 +1,10 @@
 Sábado 5 de Agosto
 
-* ¿En qué se trabajó ayer?
+* ¿En qué se trabajó ayer? 
 Se charlaron distintas soluciones para los problemas que aparecieron durante el tercer sprint.
-* ¿En que se va a trabajar hoy?
+* ¿En que se va a trabajar hoy? 
 Se aplicarán las soluciones anteriormente mencionadas.
-* ¿Qué problemas hubo?
+* ¿Qué problemas hubo? 
 Ninguno.
 
 Domingo 6 de Agosto
